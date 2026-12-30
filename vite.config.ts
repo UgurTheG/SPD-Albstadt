@@ -57,6 +57,10 @@ export default defineConfig(({ mode }) => {
             // ical.js parses ICS feeds; ics generates downloadable ICS files.
             if (id.includes('node_modules/ical.js/') || id.includes('node_modules/ics/'))
               return 'calendar'
+            // Motion fetches its layout and drag features with import(). Naming a chunk
+            // for them folds them back into the one every page loads up front.
+            if (/framer-motion|motion-dom/.test(id) && /\/(projection|layout|drag)/.test(id))
+              return undefined
             // Heavy animation library
             if (id.includes('framer-motion') || id.includes('node_modules/motion/'))
               return 'framer-motion'
