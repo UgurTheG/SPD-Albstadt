@@ -1,4 +1,10 @@
 import '@testing-library/jest-dom'
+import { MotionGlobalConfig } from 'motion/react'
+
+// happy-dom's Web Animations deviate from browsers: cancelling one leaves an unhandled
+// AbortError, and `onfinish` is called without `this`. Motion trips over both, which
+// fails the run even though every test passes — so jump straight to the end state.
+MotionGlobalConfig.skipAnimations = true
 
 // ---------------------------------------------------------------------------
 // Fetch interceptor

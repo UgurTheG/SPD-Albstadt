@@ -380,6 +380,7 @@ Tests run under **happy-dom** (not jsdom) — see `vitest.config.ts`. The global
 
 - A `fetch` stub that intercepts requests to `/` and `localhost` and returns empty JSON, preventing `ECONNREFUSED` errors from SWR calls in unit tests
 - A `window.matchMedia` stub for components that read prefers-color-scheme
+- `MotionGlobalConfig.skipAnimations = true`, so Motion jumps to each end state — happy-dom's Web Animations differ from browsers and would fail the run with unhandled errors. Check real animation behaviour in a browser, not in unit tests
 
 When writing tests, mock at the network boundary (intercept `fetch`); never mock `useData`, `useSWR`, or internal hooks directly.
 

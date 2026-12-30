@@ -31,14 +31,6 @@ const ROUTES: RouteSEO[] = [
       'Der SPD Ortsverein Albstadt: Vorstand, Mitglieder und Persnlichkeiten. Lernen Sie die Menschen hinter der sozialdemokratischen Politik in Albstadt kennen.',
     canonical: `${BASE_URL}/partei`,
     chunkName: 'Partei',
-    imagePreloads: [
-      {
-        href: '/images/abgeordnete/robin-mesarosch-sm.webp',
-        imagesrcset:
-          '/images/abgeordnete/robin-mesarosch-sm.webp 280w, /images/abgeordnete/robin-mesarosch.webp 450w',
-        imagesizes: '(max-width: 640px) 8rem, 15rem',
-      },
-    ],
   },
   {
     path: '/fraktion',

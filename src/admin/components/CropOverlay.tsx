@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import ReactCrop, { type Crop, type PixelCrop } from 'react-image-crop'
+import { ReactCrop, type Crop, type PixelCrop } from 'react-image-crop'
 import 'react-image-crop/dist/ReactCrop.css'
 import { Check, Image as ImageIcon, X } from 'lucide-react'
 
