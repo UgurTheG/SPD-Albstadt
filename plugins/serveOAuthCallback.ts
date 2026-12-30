@@ -2,7 +2,7 @@ import { createHmac, randomBytes } from 'node:crypto'
 import type { Plugin } from 'vite'
 import { resolveAllowedUrl, verifyRefUpdate } from '../api/github'
 
-// ─── Cookie helpers (mirrors api/auth/cookies.ts for dev server) ───────────────
+// ─── Cookie helpers (mirrors server/cookies.ts for dev server) ───────────────
 
 function signState(state: string, secret: string): string {
   const sig = createHmac('sha256', secret).update(state).digest('hex')

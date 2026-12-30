@@ -9,7 +9,7 @@ vi.mock('node:https', () => {
 
 import ics, { isAllowedIcsUrl } from '../ics'
 import presence, { isGitHubAvatarUrl } from '../admin-presence'
-import { makeLoginCookieValue } from '../auth/cookies'
+import { makeLoginCookieValue } from '../../server/cookies'
 import { makeRequest, makeResponse } from './helpers'
 
 describe('GET /api/ics', () => {

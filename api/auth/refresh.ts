@@ -6,9 +6,9 @@ import {
   isAllowedOrigin,
   ACCESS_TOKEN_COOKIE,
   REFRESH_TOKEN_COOKIE,
-} from './cookies.js'
-import { rateLimit, getClientIP } from './rateLimit.js'
-import { fetchGitHubLogin, hasPushAccess, isLoginAllowed } from './access.js'
+} from '../../server/cookies.js'
+import { rateLimit, getClientIP } from '../../server/rateLimit.js'
+import { fetchGitHubLogin, hasPushAccess, isLoginAllowed } from '../../server/access.js'
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   res.setHeader('Cache-Control', 'no-store')

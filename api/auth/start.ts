@@ -1,7 +1,7 @@
 import { randomBytes } from 'node:crypto'
 import type { VercelRequest, VercelResponse } from '../vercel.d.ts'
-import { signState, serializeCookie, STATE_COOKIE, STATE_MAX_AGE_S } from './cookies.js'
-import { rateLimit, getClientIP } from './rateLimit.js'
+import { signState, serializeCookie, STATE_COOKIE, STATE_MAX_AGE_S } from '../../server/cookies.js'
+import { rateLimit, getClientIP } from '../../server/rateLimit.js'
 
 /**
  * GET /api/auth/start

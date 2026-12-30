@@ -24,8 +24,8 @@ import {
   verifyLoginCookie,
   ACCESS_TOKEN_COOKIE,
   USER_LOGIN_COOKIE,
-} from './auth/cookies.js'
-import { rateLimit, getClientIP } from './auth/rateLimit.js'
+} from '../server/cookies.js'
+import { rateLimit, getClientIP } from '../server/rateLimit.js'
 import { Redis } from '@upstash/redis'
 
 // ─── Allowed tab keys (must match src/admin/config/tabs.ts) ──────────────────

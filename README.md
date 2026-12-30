@@ -60,7 +60,8 @@ Wichtige Verzeichnisse:
 - `public/data/`: redaktionelle Inhalte als JSON
 - `public/images/`: Bilder
 - `public/documents/`: PDFs und andere Dokumente
-- `api/`: serverseitige Endpunkte (Vercel Functions)
+- `api/`: serverseitige Endpunkte (Vercel Functions; jede Datei wird als eigene Function ausgeliefert)
+- `server/`: gemeinsamer Servercode der Endpunkte
 - `vercel.json`: Rewrites und Cache-Header
 
 ## 4. Lokale Entwicklung

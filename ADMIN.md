@@ -99,8 +99,8 @@ Automatic session expiry instead saves drafts, pending uploads, undo history and
 - `api/auth/session.ts` — returns authentication status (never exposes token)
 - `api/auth/refresh.ts` — refreshes access token using refresh token
 - `api/auth/logout.ts` — clears all auth cookies
-- `api/auth/cookies.ts` — HMAC signing, cookie serialisation, origin allowlist
-- `api/auth/rateLimit.ts` — in-memory rate limiter
+- `server/cookies.ts` — HMAC signing, cookie serialisation, origin allowlist
+- `server/rateLimit.ts` — in-memory rate limiter
 - `api/github.ts` — server-side proxy for all GitHub API calls (path-restricted)
 - `api/admin-presence.ts` — real-time admin presence tracking (active tab, dirty tabs)
 

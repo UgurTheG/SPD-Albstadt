@@ -1,7 +1,7 @@
 import type { VercelRequest, VercelResponse } from './vercel.d.ts'
 import { readFileSync } from 'fs'
 import { join } from 'path'
-import { rateLimit, getClientIP } from './auth/rateLimit.js'
+import { rateLimit, getClientIP } from '../server/rateLimit.js'
 import { fetchCalendar } from '../server/fetchCalendar.js'
 
 const DEFAULT_ICS_URL = ''
