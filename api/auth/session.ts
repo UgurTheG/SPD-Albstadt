@@ -5,8 +5,8 @@ import {
   clearAuthCookies,
   ACCESS_TOKEN_COOKIE,
   TOKEN_EXPIRES_COOKIE,
-} from './cookies.js'
-import { rateLimit, getClientIP } from './rateLimit.js'
+} from '../../server/cookies.js'
+import { rateLimit, getClientIP } from '../../server/rateLimit.js'
 
 /**
  * GET /api/auth/session

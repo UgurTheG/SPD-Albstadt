@@ -1,7 +1,7 @@
 import type { VercelRequest, VercelResponse } from './vercel.d.ts'
-import { parseCookies, isAllowedOrigin, ACCESS_TOKEN_COOKIE } from './auth/cookies.js'
-import { REPO_OWNER, REPO_NAME } from './auth/access.js'
-import { rateLimit, getClientIP } from './auth/rateLimit.js'
+import { parseCookies, isAllowedOrigin, ACCESS_TOKEN_COOKIE } from '../server/cookies.js'
+import { REPO_OWNER, REPO_NAME } from '../server/access.js'
+import { rateLimit, getClientIP } from '../server/rateLimit.js'
 
 /**
  * POST /api/github

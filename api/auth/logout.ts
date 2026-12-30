@@ -1,6 +1,11 @@
 import type { VercelRequest, VercelResponse } from '../vercel.d.ts'
-import { clearAuthCookies, isAllowedOrigin, parseCookies, ACCESS_TOKEN_COOKIE } from './cookies.js'
-import { rateLimit, getClientIP } from './rateLimit.js'
+import {
+  clearAuthCookies,
+  isAllowedOrigin,
+  parseCookies,
+  ACCESS_TOKEN_COOKIE,
+} from '../../server/cookies.js'
+import { rateLimit, getClientIP } from '../../server/rateLimit.js'
 
 /**
  * POST /api/auth/logout

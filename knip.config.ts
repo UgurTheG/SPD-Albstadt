@@ -6,7 +6,7 @@ const config: KnipConfig = {
     // Vercel serverless functions — not imported, called via HTTP
     'api/**/*.ts',
   ],
-  project: ['src/**/*.{ts,tsx}', 'api/**/*.ts'],
+  project: ['src/**/*.{ts,tsx}', 'api/**/*.ts', 'server/**/*.ts'],
   ignoreDependencies: [
     // Imported via CSS (@import), not JS — knip can't trace CSS imports
     '@fontsource-variable/inter',

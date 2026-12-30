@@ -1,7 +1,13 @@
 import type { VercelRequest, VercelResponse } from '../vercel.d.ts'
-import { parseCookies, verifyState, makeAuthCookies, clearCookie, STATE_COOKIE } from './cookies.js'
-import { rateLimit, getClientIP } from './rateLimit.js'
-import { fetchGitHubLogin, hasPushAccess, isLoginAllowed } from './access.js'
+import {
+  parseCookies,
+  verifyState,
+  makeAuthCookies,
+  clearCookie,
+  STATE_COOKIE,
+} from '../../server/cookies.js'
+import { rateLimit, getClientIP } from '../../server/rateLimit.js'
+import { fetchGitHubLogin, hasPushAccess, isLoginAllowed } from '../../server/access.js'
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   res.setHeader('Cache-Control', 'no-store')
